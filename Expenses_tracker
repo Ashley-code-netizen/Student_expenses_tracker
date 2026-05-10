@@ -14,10 +14,12 @@ while True:
     if choice == "1":
         name = input("Enter expense name: ")
         amount = float(input("Enter amount: R"))
+        Category = input("enter category(food/transport/Data/etc):") 
 
         expense = {
             "name": name,
             "amount": amount
+            "category: category 
         }
 
         expenses.append(expense)
@@ -37,7 +39,8 @@ while True:
 
         for expense in expenses:
             total += expense["amount"]
-
+If total>2000:
+       print("WARNING:Budget exceeded") 
         print(f"\nTotal Spending: R{total}")
 
     elif choice == "4":
@@ -46,5 +49,6 @@ while True:
 
     else:
         print("Invalid option.")
+
 Added version of expenses tracker.
-```
+
